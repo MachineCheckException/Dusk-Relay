@@ -1,0 +1,9 @@
+.build/
+.DS_Store
+*.app/
+*.dSYM/
+assets/*.wad
+assets/*.WAD
+*.bmp
+*.ppm
+Dusk-Relay-macOS-*.zip
